@@ -1,6 +1,8 @@
 - [Home](Home)
 - [Conditions](Conditions)
 - [Custom HUD](Custom-HUD)
+- [Custom Screens](Custom-Screens)
 - [For Developers](For-Developers)
 - [HUD Editor](HUD-Editor)
+- [Screen Actions](Screen-Actions)
 - [Variables](Variables)
