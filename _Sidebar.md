@@ -1,4 +1,5 @@
 - [Home](Home)
+- [Boss Bars and Title Cards](Boss-Bars-and-Title-Cards)
 - [Conditions](Conditions)
 - [Custom HUD](Custom-HUD)
 - [Custom Screens](Custom-Screens)
